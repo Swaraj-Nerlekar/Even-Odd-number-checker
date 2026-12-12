@@ -4,6 +4,10 @@ from rich.console import Console
 
 #Input and variables
 
+console = Console()
+console.clear()
+
+
 def Even():
     console.print(
             Panel("{number} is a [bold blue]Even[/bold blue] Number!",
