@@ -6,7 +6,7 @@ Hello! I'm a beginner trying to learn python and c++, I created this project to 
 if you are interested in my code and want to review it, copy paste this command in your terminal
 
 ```  
-git clone https://github.com/Swaraj-Nerlekar2675/Even-Odd-number-checker
+git clone https://github.com/Swaraj-Nerlekar/Even-Odd-number-checker
      cd 'Even-Odd-number-checker'
      python3 app.py
 ```
