@@ -11,8 +11,8 @@ git clone https://github.com/Swaraj-Nerlekar/Even-Odd-number-checker
      python3 app.py
 ```
 
-## Library
-I used Rich-library here so if you want to download just paste this in your terminal
+[!NOTE]
+If your system doesnt have rich library and it shows 'ModuleNotFoundError: No module named 'rich', install it with this comand: 
 
 ```  
    pip install rich
