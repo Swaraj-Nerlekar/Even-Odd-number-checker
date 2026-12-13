@@ -1,6 +1,6 @@
 # Even-Odd number checker
 
-Hello! I'm a beginner trying to learn python and c++, I created this project to practice my coding skills.
+Even-Odd number checker in Python with Rich
 
 ## Installation
 if you are interested in my code and want to review it, copy paste this command in your terminal
