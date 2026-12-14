@@ -1,6 +1,6 @@
 # Even-Odd number checker
 
-Even-Odd number checker in Python with Rich
+Even-Odd number checker in Python with Rich, It also gives you the multiplication table of the given number.
 
 ## Installation
 if you are interested in my code and want to review it, copy paste this command in your terminal
